@@ -1,0 +1,15 @@
+# SignalOS GEO Audit
+
+> Free, open-source check of what AI search engines can reach and read on a public web page. No account needed.
+
+Enter a public web address to get a score out of 100, the five fixes that matter most and a starter llms.txt file. The score describes technical readiness. It does not predict or guarantee AI citations, rankings or listings.
+
+## Documentation
+
+- [README](https://github.com/topgeoclaim/signalos-geo-audit/blob/main/README.md): what is checked, how to deploy a copy, the API and its limits
+- [Scoring rules](https://github.com/topgeoclaim/signalos-geo-audit/blob/main/src/lib/scoring.ts): the public weights and grades
+- [Agent skill](https://github.com/topgeoclaim/signalos-geo-audit/blob/main/skills/geo-audit/SKILL.md): run the same audit from a coding agent
+
+## Managed help
+
+- [TopGEOClaim](https://topgeoclaim.com): ongoing GEO execution and white-label fulfillment

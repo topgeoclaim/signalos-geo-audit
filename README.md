@@ -21,6 +21,10 @@ Enter a public web address. You get a score out of 100, the five fixes that matt
 
 Grades: A from 90, B from 75, C from 60, D from 40, F below 40. The rules are fixed and public. Read [`scanner.ts`](./src/lib/scanner.ts) and [`scoring.ts`](./src/lib/scoring.ts) to see how each point is earned.
 
+## Your own copy
+
+On Vercel, the canonical link, sitemap and share image use your production domain automatically. On another host, set `VERCEL_PROJECT_PRODUCTION_URL` to your domain, without `https://`, when you build. If you run a copy under your own name, edit `public/llms.txt` and replace `src/app/opengraph-image.png`.
+
 ## Install the Agent Skill
 
 ```sh
