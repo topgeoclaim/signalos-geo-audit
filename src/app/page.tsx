@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AuditForm, type Agency } from "@/components/AuditForm";
+import { Faq } from "@/components/Faq";
 import { ManagedCtaFooter } from "@/components/ManagedCtaFooter";
 import { Ruler } from "@/components/Ruler";
 import { ScoreReport } from "@/components/ScoreReport";
@@ -53,10 +54,13 @@ export default function Home() {
         {report ? (
           <ScoreReport key={report.scannedAt} report={report} agency={agency} />
         ) : (
-          <section className="mt-16 print:hidden" aria-label="How the score is built">
-            <h2 className="text-xl font-bold">How the 100 points are shared</h2>
-            <Ruler parts={PILLARS.map(({ id, name, max, summary }) => ({ id, name, max, note: summary }))} />
-          </section>
+          <>
+            <section className="mt-16 print:hidden" aria-label="How the score is built">
+              <h2 className="text-xl font-bold">How the 100 points are shared</h2>
+              <Ruler parts={PILLARS.map(({ id, name, max, summary }) => ({ id, name, max, note: summary }))} />
+            </section>
+            <Faq />
+          </>
         )}
       </main>
       <ManagedCtaFooter hideInPrint={Boolean(agency.name.trim())} />

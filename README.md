@@ -23,7 +23,7 @@ Grades: A from 90, B from 75, C from 60, D from 40, F below 40. The rules are fi
 
 ## Your own copy
 
-On Vercel, the canonical link, sitemap and share image use your production domain automatically. On another host, set `VERCEL_PROJECT_PRODUCTION_URL` to your domain, without `https://`, when you build. If you run a copy under your own name, edit `public/llms.txt` and replace `src/app/opengraph-image.png`.
+On Vercel, the canonical link, sitemap and share image use your production domain automatically. On another host, set `VERCEL_PROJECT_PRODUCTION_URL` to your domain, without `https://`, when you build. If you run a copy under your own name, edit `public/llms.txt`, `src/lib/faq.ts` and the JSON-LD in `src/app/layout.tsx`, and replace `src/app/opengraph-image.png`.
 
 ## Install the Agent Skill
 
